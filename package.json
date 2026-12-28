@@ -1,0 +1,26 @@
+{
+  "name": "square-up",
+  "version": "0.1.0",
+  "description": "Square Up is a shared expense manager for groups—whether it’s a trip, a shared apartment, or a group dinner.",
+  "homepage": "https://github.com/Radishetta/square-up#readme",
+  "bugs": {
+    "url": "https://github.com/Radishetta/square-up/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Radishetta/square-up.git"
+  },
+  "license": "MIT",
+  "author": "Radishetta",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "engines": {
+    "node": "^26.0.0"
+  },
+  "private": true
+}
