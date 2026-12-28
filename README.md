@@ -12,25 +12,50 @@ Log who paid for what and how much, automatically calculate each person's exact 
 ## Getting Started
 
 1. **Clone the repository:**
+
    ```bash
    git clone https://github.com/Radishetta/square-up.git
    cd square-up
    ```
 
 2. **Install dependencies:**
+
    ```bash
    npm install
    ```
 
 3. **Run the project:**
-   * **Standard mode:**
+   - **Standard mode:**
+
      ```bash
      npm start
      ```
-   * **Development mode (auto-restarts on file changes):**
+
+   - **Development mode (auto-restarts on file changes):**
+
      ```bash
      npm run dev
      ```
+
+## Testing & Code Quality
+
+- **Run unit tests:**
+
+  ```bash
+  npm test
+  ```
+
+- **Check linting and formatting:**
+
+  ```bash
+  npm run check
+  ```
+
+- **Auto-fix linting and formatting:**
+
+  ```bash
+  npm run check:write
+  ```
 
 ## License
 
