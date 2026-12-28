@@ -30,11 +30,32 @@ Log who paid for what and how much, automatically calculate each person's exact 
      ```bash
      npm start
      ```
+
    - **Development mode (auto-restarts on file changes):**
 
      ```bash
      npm run dev
      ```
+
+## Testing & Code Quality
+
+- **Run unit tests:**
+
+  ```bash
+  npm test
+  ```
+
+- **Check linting and formatting:**
+
+  ```bash
+  npm run check
+  ```
+
+- **Auto-fix linting and formatting:**
+
+  ```bash
+  npm run check:write
+  ```
 
 ## License
 
